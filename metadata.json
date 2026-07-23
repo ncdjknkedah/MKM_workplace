@@ -1,0 +1,6 @@
+{
+  "name": "Modul Kesihatan Mental JKN Kedah",
+  "description": "Modul pembelajaran interaktif pengurusan kesihatan mental di tempat kerja untuk kakitangan Jabatan Kesihatan Negeri Kedah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
